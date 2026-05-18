@@ -1,0 +1,26 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  margin: 0 auto;
+  width: 80%;
+}
+
+.emptyCourseList {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  gap: 1.5rem;
+}
+
+.addCourseButton {
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.813rem 2.25rem;
+  color: white;
+  background-color: #007298;
+  border-radius: 0.25rem;
+  text-align: center;
+}

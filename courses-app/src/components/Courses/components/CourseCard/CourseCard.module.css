@@ -1,0 +1,65 @@
+.courseCard {
+  display: flex;
+  flex-direction: column;
+  border-radius: 0.3rem;
+  border-left: 5px solid #343e48;
+  box-shadow: 2px 0px 5px 5px #d6d6d6;
+  margin-bottom: 2rem;
+  padding: 1.3rem 2.2rem 2.2rem 2rem;
+  font-size: 1.2rem;
+}
+
+.courseCard h2 {
+  color: black;
+  margin-bottom: 0.625rem;
+}
+
+.courseCardContent {
+  display: flex;
+  justify-content: space-between;
+  gap: 5rem;
+}
+
+.courseCardDescription {
+  width: 70%;
+}
+
+.courseCardInfo {
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+}
+
+.courseCardAuthors {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.courseCardButton {
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.813rem 2.25rem;
+  color: white;
+  background-color: #007298;
+  border-radius: 0.25rem;
+  text-align: center;
+}
+
+.courseCardButton img {
+  width: 2rem;
+  height: 2.1rem
+}
+
+.courseCardButtons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+@media screen and (max-width: 756px) {
+  .courseCardButtons {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

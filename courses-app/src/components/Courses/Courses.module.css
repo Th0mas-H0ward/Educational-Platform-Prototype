@@ -1,0 +1,10 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  flex-grow: 1;
+  margin: 0 auto;
+  width: 80%;
+  overflow-y: auto;
+  padding: 0 1rem;
+}

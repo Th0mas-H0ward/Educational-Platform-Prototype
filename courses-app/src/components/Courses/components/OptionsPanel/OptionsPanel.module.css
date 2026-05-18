@@ -1,0 +1,32 @@
+.optionsPanel {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin-top: 5rem;
+  margin-bottom: 2rem;
+}
+
+.searchControls {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.searchControls input {
+  min-width: 25rem;
+  min-height: 3.125rem;
+  padding: 0.813rem 1rem;
+  background-color: aliceblue;
+  border-radius: 0.3rem;
+  font-size: 1rem;
+  border: 1px solid #CFCFCF;
+}
+
+.searchButton, .addCourseButton {
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.813rem 2.25rem;
+  color: white;
+  background-color: #007298;
+  border-radius: 0.25rem;
+  text-align: center;
+}
